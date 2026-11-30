@@ -11,10 +11,7 @@ export default function OrderContents({ order , removeItem}: OrderContentProps) 
     <div>
       <h2 className="font-black text-4xl">Consumo</h2>
       <div className="space-y-3 mt-10">
-        {order.length === 0 ? (
-          <p className="text-center">Orden esta vacia</p>
-        ) : (
-          order.map((item) => (
+        {order.map((item) => (
             <div className="flex justify-between items-center border-t border-gray-200 py-5 last-of-type:border-b" key={item.id}>
               <div>
                 <p className="text-lg">
@@ -30,7 +27,7 @@ export default function OrderContents({ order , removeItem}: OrderContentProps) 
               </button>
             </div>
           ))
-        )}
+        }
       </div>
     </div>
   );
